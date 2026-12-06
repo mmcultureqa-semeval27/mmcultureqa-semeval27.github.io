@@ -17,10 +17,15 @@
   iso: "2026-11-16"
   note: "Devtest questions on Hugging Face; the dev-test leaderboards on EvalAI are open for all seventeen tracks."
   released: true
+- label: "Brazilian Portuguese, Spanish, and Hausa released"
+  date: "23 November 2026"
+  iso: "2026-11-23"
+  note: "Train, dev and devtest data for three more tracks, bringing the release to twenty language tracks. EvalAI leaderboards for these three tracks follow."
+  released: true
 - label: "Remaining languages"
   date: "To be announced"
   iso: "2026-12-31"
-  note: "Brazilian Portuguese, Spanish, Chinese, Oromo, and Somali."
+  note: "Chinese (Mandarin), Oromo, and Somali."
 - label: "Evaluation phase begins"
   date: "10 January 2027"
   iso: "2027-01-10"
@@ -42,4 +47,4 @@
 - label: "SemEval 2027 workshop"
   date: "Summer 2027"
   iso: "2027-07-01"
-  note: "Co-located with a major NLP conference."
+  note: "Co-located with ACL 2027 in Kyoto, Japan."

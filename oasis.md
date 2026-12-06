@@ -71,7 +71,7 @@ Photo: <a href="https://commons.wikimedia.org/wiki/File:Nmoq.jpg" rel="noopener"
 
 The shared-task datasets are hosted on [Hugging Face](<{{ site.dataset_url }}>).
 
-Data for individual languages will be **released progressively**, rather than all at once. Please check the [timeline](/#dates) and the Hugging Face repository regularly for the availability of each language-specific dataset.
+Train, dev and devtest data are available for **{{ site.data.languages | where: "splits", "Train · Dev · Devtest" | size }} language tracks**. See the [language tracks](/#languages) for the current releases. Data for the remaining languages will be **released progressively**; check the [timeline](/#dates) and the Hugging Face repository for updates.
 
 All language tracks are expected to have the required data available before the corresponding evaluation phase.
 
@@ -81,17 +81,10 @@ The shared-task dataset is planned for release under the **CC BY-NC-SA 4.0** lic
 
 ## Citation
 
-If you use the **MMCultureQA** shared-task data, please cite the relevant dataset papers listed below. We will continue to add citations for newly released language-specific datasets as they become available.
+Citation of the **OASIS paper is mandatory** for every system description paper. The MMCultureQA task overview and SemEval shared-task dataset citations are **TBA**; see the [required citations]({{ '/submission/#required-citations' | relative_url }}) for updates. Cite the other associated papers below when relevant to your work.
 
-{% raw %}
+The latest BibTeX entries are maintained in the [repository bibliography](https://github.com/mmcultureqa-semeval27/mmcultureqa/blob/main/bibtex/bibliography.bib). The overview paper's BibTeX will be added to that file when available.
 
+```bibtex
+{% include_relative assets/bib/associated-papers.bib %}
 ```
-@article{alam2025everydaymmqa,
-  title = {{OASIS}: A Multilingual and Multimodal Dataset for Culturally Grounded Spoken Visual QA},
-  author = {Alam, Firoj and Shahroor, Ali Ezzat and Hasan, Md. Arid and Ali, Zien Sheikh and Bhatti, Hunzalah Hassan and Kmainasi, Mohamed Bayan and Chowdhury, Shammur Absar and Mousi, Basel and Dalvi, Fahim and Durrani, Nadir and Milic-Frayling, Natasa},
-  journal = {arXiv preprint arXiv:2510.06371},
-  year = {2025}
-}
-
-```
-{% endraw %}

@@ -11,12 +11,16 @@ changefreq: weekly
 
 <ol class="steps">
   <li>Fill in the <a href="{{ site.registration_url }}" rel="noopener" target="_blank">registration form</a> and accept the dataset usage terms.</li>
-  <li>Download the tracks you want from <a href="{{ site.dataset_url }}" rel="noopener" target="_blank">Hugging Face</a>. Seventeen tracks have train, dev and devtest data; the rest follow the <a href="/#dates">timeline</a>.</li>
+  <li>Download the tracks you want from <a href="{{ site.dataset_url }}" rel="noopener" target="_blank">Hugging Face</a>. {{ site.data.languages | where: "splits", "Train · Dev · Devtest" | size }} tracks have train, dev and devtest data; the rest follow the <a href="/#dates">timeline</a>.</li>
   <li>Build a system for Task 1 (spoken), Task 2 (textual), or both, in whichever language tracks you choose.</li>
   <li>Check your scores locally with the <a href="{{ site.github_url }}/tree/main/scorer" rel="noopener" target="_blank">scorer</a>, and validate your file with the <a href="{{ site.github_url }}/tree/main/format_checker" rel="noopener" target="_blank">format checker</a>.</li>
   <li>Upload your devtest predictions now, and your test predictions during the evaluation phase, on the <a href="#submission">submission platform for your task</a>.</li>
-  <li>Submit a system description paper for the SemEval 2027 proceedings (required for every team) and present it at the workshop.</li>
+  <li>Submit a <a href="{{ '/submission/' | relative_url }}">system description paper</a> for the SemEval 2027 proceedings (required for every team) through <a href="https://openreview.net/group?id=aclweb.org/ACL/2027/Workshop/SemEval_Task-6" rel="noopener" target="_blank">OpenReview</a>, and present it at the workshop, co-located with ACL 2027.</li>
 </ol>
+
+## Participation tutorial
+
+Download the [participation tutorial (PDF)]({{ '/assets/tutorials/participating-shared-task-tutorial-semeval-2027.pdf' | relative_url }}) for a guide to taking part in the shared task.
 
 ## Code
 
@@ -36,7 +40,7 @@ Upload your predictions through the corresponding task page:
 - [Task 1: Spoken Visual QA](https://eval.qcri.org/web/challenges/challenge-page/1/overview)
 - [Task 2: Textual Visual QA](https://eval.qcri.org/web/challenges/challenge-page/2/overview)
 
-**Note:** The dev-test phase is open now for all seventeen released tracks; pick your language in the Language field when you upload. The test phase opens with the evaluation period in January.
+**Note:** The dev-test leaderboards are open for seventeen tracks. Leaderboards for Brazilian Portuguese, Spanish, and Hausa will follow; their train, dev and devtest data are already available on [Hugging Face]({{ site.dataset_url }}). Pick your language in the Language field when you upload. The test phase opens with the evaluation period in January.
 
 ### Submission tutorial
 
@@ -54,13 +58,18 @@ The full rules ship with the [code repository]({{ site.github_url }}). The essen
 - Enter any subset. Systems are ranked per task and per track.
 - The official ranking metric is BERTScore F1, described under
   [Evaluation](/tasks/#evaluation).
-- **Open-weight models only.** Any architecture, pipeline, fine-tuning or prompting setup is
-  allowed, as long as every model in your system has publicly released weights. You may run
-  them yourself or call them through a hosted API. Closed models such as GPT, Gemini or Claude
-  are not allowed.
+- **Open-weight models during inference.** Any architecture, pipeline, fine-tuning or prompting
+  setup is allowed, as long as every model used during inference has publicly released weights.
+  You may run these models yourself or call them through a hosted API.
+- **Closed models.** Closed models may be used for feature extraction and data augmentation
+  before inference, but they must not be used during inference. To ensure reproducibility,
+  describe these methods in the system description paper. The organizers may ask teams to
+  share their code repository, and publicly releasing the repository is strongly encouraged.
 - Public external data is permitted. Document every model and dataset you used.
-- **A system description paper is mandatory.** Every participating team must submit one after
-  the evaluation period.
+- **A system description paper is mandatory.** Every participating team must submit at least one after
+  the evaluation period. One paper covering both tasks is strongly encouraged; two papers are
+  allowed for completely different methodologies. Organizers may ask teams to combine papers
+  if the approaches are not sufficiently different. See the [system paper guidelines]({{ '/submission/' | relative_url }}), including the mandatory OASIS citation.
 - The data is licensed for non-commercial research use; see
   [the dataset page](/oasis/#license).
 

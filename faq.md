@@ -24,9 +24,27 @@ Anyone can participate, either independently or as part of a team.
 </details>
 
 <details class="faq-item" markdown="1">
+<summary>Can a team consist of one person?</summary>
+
+Yes. A single person can register and participate as a team.
+</details>
+
+<details class="faq-item" markdown="1">
+<summary>How should I choose a team name?</summary>
+
+We recommend a short, fictional, one-word team name, such as `Atlas`. Avoid using an author's name as the team name. Use the same team name for registration, leaderboard submissions, and the system description paper.
+</details>
+
+<details class="faq-item" markdown="1">
 <summary>Is there a fee to participate?</summary>
 
 Participation in the shared task is completely free.
+</details>
+
+<details class="faq-item" id="certificates" open markdown="1">
+<summary>Will top-ranked teams receive certificates?</summary>
+
+Yes. We will award certificates to the **top three teams in each subtask**: Task 1 (Spoken Visual QA) and Task 2 (Textual Visual QA).
 </details>
 
 <details class="faq-item" markdown="1">
@@ -50,19 +68,19 @@ This depends on the task policy. If this is relevant to your team, contact the o
 <details class="faq-item" markdown="1">
 <summary>Which models and methods can I use?</summary>
 
-Any open-weight model, in any configuration or setup: zero-shot, prompting, fine-tuning, retrieval, ensembles, or a pipeline of several models. The only requirement is that every model in your system has publicly released weights. Public external data is also permitted. Document every model and dataset you use in your system paper. See the [participation rules]({{ '/participate/#rules' | relative_url }}).
+Any open-weight model, in any configuration or setup: zero-shot, prompting, fine-tuning, retrieval, ensembles, or a pipeline of several models. Every model used during inference must have publicly released weights. Closed models may be used for feature extraction and data augmentation before inference, as explained below. Public external data is also permitted. Document every model, dataset, and method you use in your system paper. See the [participation rules]({{ '/participate/#rules' | relative_url }}).
 </details>
 
 <details class="faq-item" markdown="1">
 <summary>Can I use an API instead of running the model myself?</summary>
 
-Yes, as long as the model behind the API is open-weight. For example, calling an open-weight model through a hosted inference provider is fine.
+Yes. Any model called through an API during inference must be open-weight. For example, calling an open-weight model through a hosted inference provider is fine. Closed-model APIs may be used for feature extraction and data augmentation before inference, subject to the policy below.
 </details>
 
 <details class="faq-item" markdown="1">
 <summary>Can I use closed models such as GPT, Gemini or Claude?</summary>
 
-No. Closed models are not allowed, whether through an API or a chat interface.
+Closed models may be used for feature extraction and data augmentation before inference, but they must not be used during inference. To ensure reproducibility, describe these methods in the system description paper. The organizers may ask teams to share their code repository, and publicly releasing the repository is strongly encouraged.
 </details>
 </section>
 
@@ -94,13 +112,31 @@ The data is available from the [MMCultureQA dataset on Hugging Face]({{ site.dat
 <details class="faq-item" open markdown="1">
 <summary>Do I have to submit a system description paper?</summary>
 
-Yes. Every participating team must submit a system description paper after the evaluation period. Acceptance is subject to peer review and compliance with the SemEval submission guidelines.
+Yes. Every participating team must submit a system description paper after the evaluation period. Acceptance is subject to peer review and compliance with the SemEval submission guidelines. See the [system paper guidelines]({{ '/submission/' | relative_url }}).
+</details>
+
+<details class="faq-item" markdown="1">
+<summary>Should I submit one paper or two if I participate in both tasks?</summary>
+
+We strongly encourage teams to submit one system description paper covering both Task 1 (Spoken Visual QA) and Task 2 (Textual Visual QA). Two papers may be submitted if the methodologies are completely different. The organizers will review the papers and may ask teams to combine them if the approaches are not sufficiently different.
+</details>
+
+<details class="faq-item" markdown="1">
+<summary>Where do I submit my system description paper?</summary>
+
+Submit through the [MMCultureQA OpenReview venue](https://openreview.net/group?id=aclweb.org/ACL/2027/Workshop/SemEval_Task-6) when paper submission opens. EvalAI is for prediction files. See the [paper submission instructions]({{ '/submission/#paper-submission' | relative_url }}) for details; the exact paper deadline is TBA.
 </details>
 
 <details class="faq-item" markdown="1">
 <summary>What is the paper format?</summary>
 
-System papers should follow the official SemEval-2027 submission guidelines, including the required template and page limits. Check organizer announcements for submission instructions and deadlines.
+Use the ACL style template. Papers may have up to **4 pages of main content**, plus unlimited pages for references and appendices. See the [system paper guidelines]({{ '/submission/#format-and-review' | relative_url }}).
+</details>
+
+<details class="faq-item" markdown="1">
+<summary>Should I anonymize my paper?</summary>
+
+No. Review is **single-blind**. Include all authors' names and affiliations in the submitted paper.
 </details>
 
 <details class="faq-item" markdown="1">
@@ -108,19 +144,19 @@ System papers should follow the official SemEval-2027 submission guidelines, inc
 
 Use this format:
 
-`<Team Name> at SemEval-2027 <Task Name>: <Your Contribution>`
+`<Team Name> at SemEval-2027 Task 6: <Your Contribution>`
 
 Example:
 
-`YourTeam at SemEval-2027 MMCultureQA: Culturally Grounded Visual Question Answering`
+`Atlas at SemEval-2027 Task 6: Culturally Grounded Visual Question Answering`
 
 Follow any additional title requirements in the official SemEval-2027 submission guidelines.
 </details>
 
 <details class="faq-item" markdown="1">
-<summary>Must I cite the task overview and dataset papers?</summary>
+<summary>Which task and dataset papers must I cite?</summary>
 
-Yes. Each team is required to cite the shared task overview and dataset papers in its system paper.
+Citation of the **OASIS paper is mandatory** for every system description paper. Teams must also cite the MMCultureQA task overview and SemEval shared-task dataset papers; their official titles, authors, and BibTeX entries are **TBA**. Their entries will be added to the [repository bibliography](https://github.com/mmcultureqa-semeval27/mmcultureqa/blob/main/bibtex/bibliography.bib) when available. See the [required citations and associated papers]({{ '/submission/#required-citations' | relative_url }}).
 </details>
 
 <details class="faq-item" markdown="1">
@@ -148,7 +184,7 @@ There are no fees for submitting or publishing system description papers.
 <details class="faq-item" markdown="1">
 <summary>Where will SemEval-2027 take place?</summary>
 
-SemEval-2027 will be co-located with ACL 2027 in Kyoto, Japan.
+SemEval-2027 will be co-located with ACL 2027 in Kyoto, Japan. See the [official SemEval-2027 announcement](https://semeval.github.io/SemEval2027/).
 </details>
 
 <details class="faq-item" markdown="1">

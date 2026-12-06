@@ -1,3 +1,15 @@
+- date: "25 November 2026"
+  title: "Participant webinar"
+  text: >-
+    <strong>Date:</strong> Wednesday, November 25, 2026<br>
+    <strong>Time:</strong> 4:00 PM Qatar Time (UTC+3)<br>
+    <strong>Platform:</strong> Microsoft Teams<br>
+    <strong>Topics:</strong> Shared task overview, datasets, evaluation, starter code, submission process, and Q&amp;A.
+- date: "23 November 2026"
+  title: "Brazilian Portuguese, Spanish, and Hausa data released"
+  text: "Train, dev and devtest data are now available for Brazilian Portuguese, Spanish, and Hausa, for both spoken and textual visual QA. This brings the release to twenty language tracks. EvalAI leaderboards for these three tracks will follow."
+  link: "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27"
+  link_text: "Get the data"
 - date: "16 November 2026"
   title: "Devtest and leaderboards for all seventeen tracks"
   text: "The devtest set is now out for the thirteen new tracks (up to 1,000 items each, questions only), and the dev-test leaderboards on EvalAI are open for all seventeen released tracks, for both the spoken and the textual task."

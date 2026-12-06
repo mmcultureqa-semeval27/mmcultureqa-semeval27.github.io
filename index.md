@@ -43,7 +43,7 @@ changefreq: weekly
     {% assign soon_langs = site.data.languages | where_exp: "l", "l.available != true" %}
     {% assign open_count = full_langs.size | plus: td_langs.size %}
 
-    <p class="section-intro">{{ open_count }} tracks are open on <a href="{{ site.dataset_url }}" rel="noopener" target="_blank">Hugging Face</a>. Every question comes as text and as audio; the test set uses human recordings.</p>
+    <p class="section-intro">Data is available for {{ open_count }} language tracks on <a href="{{ site.dataset_url }}" rel="noopener" target="_blank">Hugging Face</a>. Every question comes as text and as audio; the test set uses human recordings.</p>
 
     <p class="lang-group-label open">Train, dev and devtest <span class="count">{{ full_langs | size }} tracks</span></p>
     <ul class="lang-grid">

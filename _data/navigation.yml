@@ -6,6 +6,8 @@
   url: "/oasis/"
 - name: "Participate"
   url: "/participate/"
+- name: "System papers"
+  url: "/submission/"
 - name: "FAQ"
   url: "/faq/"
 - name: "Organizers"

@@ -131,11 +131,22 @@
   code: "pt"
   script: "latin"
   country: "Brazil"
+  available: true
+  splits: "Train · Dev · Devtest"
 - name: "Spanish"
   native: "Español"
   code: "es"
   script: "latin"
   country: "Spain"
+  available: true
+  splits: "Train · Dev · Devtest"
+- name: "Hausa"
+  native: "Hausa"
+  code: "ha"
+  script: "latin"
+  country: "Nigeria"
+  available: true
+  splits: "Train · Dev · Devtest"
 - name: "Chinese (Mandarin)"
   native: "中文"
   code: "zh"
