@@ -22,10 +22,20 @@
   iso: "2026-11-23"
   note: "Train, dev and devtest data for three more tracks, bringing the release to twenty language tracks. EvalAI leaderboards for these three tracks follow."
   released: true
+- label: "Chinese (Mandarin) released"
+  date: "13 December 2026"
+  iso: "2026-12-13"
+  note: "Train, dev and devtest data for Chinese (Mandarin), bringing the release to twenty-one language tracks. The EvalAI leaderboard for this track follows."
+  released: true
+- label: "Country-track data refreshed"
+  date: "14 December 2026"
+  iso: "2026-12-14"
+  note: "Geographic filtering removed wrong-country images from affected country-track train, dev and devtest sets. Re-download the latest files for affected tracks. MENA and the final test sets are unaffected."
+  released: true
 - label: "Remaining languages"
   date: "To be announced"
   iso: "2026-12-31"
-  note: "Chinese (Mandarin), Oromo, and Somali."
+  note: "Oromo and Somali."
 - label: "Evaluation phase begins"
   date: "10 January 2027"
   iso: "2027-01-10"

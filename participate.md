@@ -40,7 +40,9 @@ Upload your predictions through the corresponding task page:
 - [Task 1: Spoken Visual QA](https://eval.qcri.org/web/challenges/challenge-page/1/overview)
 - [Task 2: Textual Visual QA](https://eval.qcri.org/web/challenges/challenge-page/2/overview)
 
-**Note:** The dev-test leaderboards are open for seventeen tracks. Leaderboards for Brazilian Portuguese, Spanish, and Hausa will follow; their train, dev and devtest data are already available on [Hugging Face]({{ site.dataset_url }}). Pick your language in the Language field when you upload. The test phase opens with the evaluation period in January.
+**Note:** The dev-test leaderboards are open for seventeen tracks. Leaderboards for Brazilian Portuguese, Spanish, Hausa, and Chinese (Mandarin) will follow; their train, dev and devtest data are already available on [Hugging Face]({{ site.dataset_url }}). Pick your language in the Language field when you upload. The test phase opens with the evaluation period in January.
+
+**Data update (14 December 2026):** Geographic filtering changed the train, dev and devtest sets for affected country tracks. Re-download the latest data files and corresponding image and audio archives for those tracks before further training, evaluation, or submission. MENA and the final test sets are unaffected.
 
 ### Submission tutorial
 

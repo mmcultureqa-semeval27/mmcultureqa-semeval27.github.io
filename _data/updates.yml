@@ -1,3 +1,13 @@
+- date: "14 December 2026"
+  title: "Country-track datasets refreshed"
+  text: "Geographic checks identified and removed images showing a different country from the affected train, dev and devtest sets. Please re-download the latest data files and corresponding image and audio archives for affected tracks. MENA and the final test sets are unaffected."
+  link: "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27"
+  link_text: "Get the updated data"
+- date: "13 December 2026"
+  title: "Chinese (Mandarin) data released"
+  text: "Train, dev and devtest data are now available for Chinese (Mandarin), for both spoken and textual visual QA. There are now twenty-one released language tracks. Oromo and Somali are still coming soon; the final test sets will follow during the evaluation period."
+  link: "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27"
+  link_text: "Get the data"
 - date: "25 November 2026"
   title: "Participant webinar"
   text: >-

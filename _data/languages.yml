@@ -152,6 +152,8 @@
   code: "zh"
   script: "han"
   country: "China"
+  available: true
+  splits: "Train · Dev · Devtest"
 - name: "Oromo"
   native: "Afaan Oromoo"
   code: "om"

@@ -75,6 +75,8 @@ Train, dev and devtest data are available for **{{ site.data.languages | where: 
 
 All language tracks are expected to have the required data available before the corresponding evaluation phase.
 
+**Data update (14 December 2026):** Geographic checks removed images identified with high confidence as showing a different country from affected country-track train, dev and devtest sets. Please re-download the latest data files and corresponding image and audio archives for affected tracks. MENA and the final test sets are unaffected.
+
 ## License
 
 The shared-task dataset is planned for release under the **CC BY-NC-SA 4.0** license: free for non-commercial research use, with attribution and share-alike.
