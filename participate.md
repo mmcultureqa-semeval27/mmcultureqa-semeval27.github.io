@@ -55,7 +55,7 @@ Upload your predictions through the corresponding task page:
 
 ## Rules
 
-The full rules ship with the [code repository]({{ site.github_url }}). The essentials:
+These rules apply to both subtasks.
 
 - Enter any subset. Systems are ranked per task and per track.
 - The official ranking metric is BERTScore F1, described under
@@ -63,17 +63,31 @@ The full rules ship with the [code repository]({{ site.github_url }}). The essen
 - **Open-weight models during inference.** Any architecture, pipeline, fine-tuning or prompting
   setup is allowed, as long as every model used during inference has publicly released weights.
   You may run these models yourself or call them through a hosted API.
-- **Closed models.** Closed models may be used for feature extraction and data augmentation
-  before inference, but they must not be used during inference. To ensure reproducibility,
-  describe these methods in the system description paper. The organizers may ask teams to
-  share their code repository, and publicly releasing the repository is strongly encouraged.
-- Public external data is permitted. Document every model and dataset you used.
-- **A system description paper is mandatory.** Every participating team must submit at least one after
-  the evaluation period. One paper covering both tasks is strongly encouraged; two papers are
-  allowed for completely different methodologies. Organizers may ask teams to combine papers
-  if the approaches are not sufficiently different. See the [system paper guidelines]({{ '/submission/' | relative_url }}), including the mandatory OASIS citation.
-- The data is licensed for non-commercial research use; see
-  [the dataset page](/oasis/#license).
+- **Test-time augmentation.** You may transform images, paraphrase questions, and aggregate
+  answers across variants if the transformations preserve the original meaning.
+- **Unsupervised test-time adaptation.** You may update model parameters using only unlabeled
+  evaluation inputs and models with publicly released weights.
+- **Inference strategies.** Self-consistency, chain-of-thought reasoning, self-refinement, and
+  minimum Bayes risk (MBR) decoding are permitted under the open-weight rule.
+- **Public external data and retrieval.** Public external data, including the original OASIS
+  dataset, is permitted. You may use online retrieval and reverse image search to retrieve public
+  knowledge. Prevent evaluation data leakage in all cases and follow the open-weight rule for
+  any model used during retrieval at inference.
+- **Closed models.** Before inference, closed models may be used for feature extraction and data
+  augmentation on training data and external knowledge resources. Evaluation inputs must be
+  processed without closed models, including when features are computed in advance. The organizers
+  may ask teams to share their code repository, and public release is strongly encouraged.
+- **Computational resources.** There are no predefined limits on inference passes or computational
+  resources per sample.
+- **A system description paper is mandatory.** Every participating team must submit at least one
+  after the evaluation period. Document all methods, models, and external resources used. We
+  strongly encourage one paper covering both tasks. Two papers are allowed for completely
+  different methodologies. Organizers may ask teams to combine papers if the approaches are
+  similar. See the [system paper guidelines]({{ '/submission/' | relative_url }}), including
+  the mandatory OASIS citation.
+- The data is licensed for non-commercial research use. See the [dataset page](/oasis/#license).
+
+See the [Evaluation and Data FAQ]({{ '/faq/#evaluation-and-data' | relative_url }}) for individual answers.
 
 ## Questions?
 

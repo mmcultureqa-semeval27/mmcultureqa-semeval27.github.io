@@ -65,27 +65,10 @@ Yes. Teams may participate in Task 1 (Spoken Visual QA), Task 2 (Textual Visual 
 This depends on the task policy. If this is relevant to your team, contact the organizers before submitting runs.
 </details>
 
-<details class="faq-item" markdown="1">
-<summary>Which models and methods can I use?</summary>
-
-Any open-weight model, in any configuration or setup: zero-shot, prompting, fine-tuning, retrieval, ensembles, or a pipeline of several models. Every model used during inference must have publicly released weights. Closed models may be used for feature extraction and data augmentation before inference, as explained below. Public external data is also permitted. Document every model, dataset, and method you use in your system paper. See the [participation rules]({{ '/participate/#rules' | relative_url }}).
-</details>
-
-<details class="faq-item" markdown="1">
-<summary>Can I use an API instead of running the model myself?</summary>
-
-Yes. Any model called through an API during inference must be open-weight. For example, calling an open-weight model through a hosted inference provider is fine. Closed-model APIs may be used for feature extraction and data augmentation before inference, subject to the policy below.
-</details>
-
-<details class="faq-item" markdown="1">
-<summary>Can I use closed models such as GPT, Gemini or Claude?</summary>
-
-Closed models may be used for feature extraction and data augmentation before inference, but they must not be used during inference. To ensure reproducibility, describe these methods in the system description paper. The organizers may ask teams to share their code repository, and publicly releasing the repository is strongly encouraged.
-</details>
 </section>
 
-<section class="faq-section" id="evaluation-and-data" markdown="1">
-## Evaluation and Data
+<section class="faq-section" id="evaluation-and-data" aria-labelledby="evaluation-and-data-heading" markdown="1">
+## Evaluation and Data {#evaluation-and-data-heading}
 
 <details class="faq-item" markdown="1">
 <summary>What does the evaluation period mean?</summary>
@@ -93,7 +76,7 @@ Closed models may be used for feature extraction and data augmentation before in
 The evaluation period is the official competition window. Organizers release evaluation data at the beginning of this period, and system outputs are due before the deadline.
 </details>
 
-<details class="faq-item" markdown="1">
+<details class="faq-item" id="submission-limits" markdown="1">
 <summary>How many runs can a team submit?</summary>
 
 Submission limits are task-specific. Check the task page and platform instructions for the final limits.
@@ -103,6 +86,60 @@ Submission limits are task-specific. Check the task page and platform instructio
 <summary>Where can I find the datasets?</summary>
 
 The data is available from the [MMCultureQA dataset on Hugging Face]({{ site.dataset_url }}). See the [dataset page]({{ '/oasis/' | relative_url }}) and official announcements for release details.
+</details>
+
+<details class="faq-item" markdown="1">
+<summary>Which models and methods can I use?</summary>
+
+You may use open-weight models in any configuration, including zero-shot prompting, fine-tuning, retrieval, ensembles, and pipelines with several models. Every model used during inference must have publicly released weights. Document all methods, models, and external resources used in your system description paper. See the [participation rules]({{ '/participate/#rules' | relative_url }}).
+</details>
+
+<details class="faq-item" markdown="1">
+<summary>Can I use an API instead of running the model myself?</summary>
+
+Yes. Any model called through an API during inference must have publicly released weights. Closed-model APIs may be used for the purposes described below.
+</details>
+
+<details class="faq-item" markdown="1">
+<summary>Can I use closed models such as GPT, Gemini or Claude?</summary>
+
+Before inference, you may use closed models for feature extraction and data augmentation on training data and external knowledge resources. Evaluation inputs must be processed without closed models, including when features are computed in advance. Describe this use in your system description paper. The organizers may ask teams to share their code repository, and public release is strongly encouraged.
+</details>
+
+<details class="faq-item" markdown="1">
+<summary>Can I use test-time augmentation and aggregate the answers?</summary>
+
+Yes. Image transformations and question paraphrases must preserve the original meaning, and all inference models must have publicly released weights.
+</details>
+
+<details class="faq-item" markdown="1">
+<summary>Can I update model parameters using unlabeled evaluation inputs?</summary>
+
+Yes. Unsupervised test-time adaptation must use only unlabeled evaluation inputs and models with publicly released weights.
+</details>
+
+<details class="faq-item" markdown="1">
+<summary>Can I use self-consistency, chain-of-thought, self-refinement, or MBR decoding?</summary>
+
+Yes. All of these strategies are permitted when every model used during inference has publicly released weights.
+</details>
+
+<details class="faq-item" markdown="1">
+<summary>Can I use online retrieval or reverse image search?</summary>
+
+Yes. Retrieve only publicly available knowledge, prevent evaluation data leakage, and use only models with publicly released weights during inference.
+</details>
+
+<details class="faq-item" markdown="1">
+<summary>Can I use the original OASIS dataset as an external knowledge source?</summary>
+
+Yes, provided you prevent evaluation data leakage.
+</details>
+
+<details class="faq-item" markdown="1">
+<summary>Are there limits on inference passes or compute per sample?</summary>
+
+There are no predefined limits on inference passes or computational resources per sample. The platform applies [separate limits to submitted runs](#submission-limits).
 </details>
 </section>
 
