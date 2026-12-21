@@ -73,6 +73,7 @@ changefreq: weekly
     </ul>
     {% endif %}
 
+    {% if soon_langs.size > 0 %}
     <p class="lang-group-label">Coming soon <span class="count">{{ soon_langs | size }} tracks</span></p>
     <ul class="lang-grid">
       {% for l in soon_langs %}
@@ -85,6 +86,7 @@ changefreq: weekly
       </li>
       {% endfor %}
     </ul>
+    {% endif %}
 
     <p class="section-foot">Enter any subset. Scoring is on <a href="/tasks/">Tasks &amp; Evaluation</a>, and the code is on <a href="{{ site.github_url }}" rel="noopener" target="_blank">GitHub</a>.</p>
   </div>

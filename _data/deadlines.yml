@@ -32,10 +32,11 @@
   iso: "2026-12-14"
   note: "Geographic filtering removed wrong-country images from affected country-track train, dev and devtest sets. Re-download the latest files for affected tracks. MENA and the final test sets are unaffected."
   released: true
-- label: "Remaining languages"
-  date: "To be announced"
-  iso: "2026-12-31"
-  note: "Oromo and Somali."
+- label: "Oromo data released"
+  date: "21 December 2026"
+  iso: "2026-12-21"
+  note: "Train, dev and devtest data for Oromo, bringing the release to twenty-two language tracks. The EvalAI leaderboard for this track follows."
+  released: true
 - label: "Evaluation phase begins"
   date: "10 January 2027"
   iso: "2027-01-10"

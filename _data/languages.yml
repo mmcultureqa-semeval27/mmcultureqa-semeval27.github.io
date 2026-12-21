@@ -159,8 +159,5 @@
   code: "om"
   script: "latin"
   country: "Ethiopia"
-- name: "Somali"
-  native: "Soomaali"
-  code: "so"
-  script: "latin"
-  country: "Somalia"
+  available: true
+  splits: "Train · Dev · Devtest"
