@@ -161,3 +161,10 @@
   country: "Ethiopia"
   available: true
   splits: "Train · Dev · Devtest"
+- name: "Tigrinya"
+  native: "ትግርኛ"
+  code: "ti"
+  script: "ethiopic"
+  country: "Ethiopia"
+  available: true
+  splits: "Train · Dev · Devtest"

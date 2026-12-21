@@ -1,6 +1,6 @@
 - date: "21 December 2026"
-  title: "Oromo data released"
-  text: "Train, dev and devtest data are now available for Oromo, for both spoken and textual visual QA. There are now twenty-two released language tracks; the final test sets will follow during the evaluation period."
+  title: "Oromo and Tigrinya data released"
+  text: "Train, dev and devtest data are now available for Oromo and Tigrinya, for both spoken and textual visual QA. There are now twenty-three released language tracks; the final test sets will follow during the evaluation period."
   link: "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27"
   link_text: "Get the data"
 - date: "14 December 2026"
