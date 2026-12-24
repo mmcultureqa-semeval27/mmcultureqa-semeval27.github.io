@@ -138,3 +138,7 @@ main:
   - name: "Mamo Fideno"
     affiliation: "Jimma University"
     link: "https://www.linkedin.com/in/mamo-fideno-a06626407"
+  - name: "Yin (David) Yang"
+    affiliation: "Hamad Bin Khalifa University"
+    link: "https://www.hbku.edu.qa/en/staff/david-yin-yang"
+    thumb: "/assets/images/organizers/yin-yang.jpg"
